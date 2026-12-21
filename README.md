@@ -74,8 +74,8 @@ These reflect a mix of project use and ongoing learning; code-based builds are A
 **Bolt Healthcare · SaaS Implementation · Aug 2022–May 2026**
 Configured digital intake forms, conditional logic, JSON/data mappings, generated documents, and eSignature routes. Validated workflows and outputs and followed up on issues through Basecamp.
 
-**Shivam Institute · Franchise Owner & Technical Operations Lead**
-Managed centre operations, computer-lab systems, and training administration.
+**Shivam Institute · Franchisee Owner · Aug 2012–Sep 2015**
+Owned and ran the franchise centre: operations, computer-lab systems, and training administration.
 
 **Vishay Intertechnology · Technical Operator**
 Worked with manufacturing equipment, process procedures, and quality checks.
@@ -84,9 +84,9 @@ Worked with manufacturing equipment, process procedures, and quality checks.
 
 ## 🎓 Learning through practice
 
-**Bachelor of Computer Applications**
+**Bachelor of Computer Applications (BCA)** — Amity University Online, Cloud & Security, CGPA 7.62/10, First Division, 2022–2025.
 
-**Completed Zapier Academy paths:** AI Builder · MCP · Account Admin Essentials.
+**Zapier Academy — 10 course completions grouped in three learning areas:** AI Builder · Zapier MCP · Account Admin Essentials, plus separate Zapier Qualified badges in the same three areas.
 
 Completed learning and work in progress are distinguished on my [qualifications page](https://naveensharma.net/#qualifications).
 
@@ -102,7 +102,7 @@ I'm the founder of [Opility](https://opility.com/), my venture for practical AI,
 
 Based in Be'er Sheva, Israel. **Hindi: native · English: professional · Hebrew: conversational.**
 
-Open to AI automation, integration, SaaS implementation, and technical onboarding opportunities — suitable hybrid roles, remote contracts that can hire in Israel, and freelance projects.
+Open to suitable **full-time** AI automation, integration, SaaS implementation, and technical onboarding roles — suitable hybrid roles, remote contracts that can hire in Israel, and freelance projects.
 
 **[Visit my portfolio](https://naveensharma.net/) · [Opility](https://opility.com/) · [Connect on LinkedIn](https://www.linkedin.com/in/naveensharmatech/) · [Contact me](https://naveensharma.net/#contact)**
 
