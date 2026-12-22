@@ -4,9 +4,9 @@
 
 # Naveen Sharma
 
-### AI automation & SaaS implementation — turning curiosity into practical systems.
+### AI Automation & Integration Engineer | SaaS Implementation Specialist
 
-**AI Workflow Automation Specialist · Founder of [Opility](https://opility.com/)**
+**Founder of [Opility](https://opility.com/)**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-naveensharma.net-172321?style=for-the-badge&labelColor=a7d94f)](https://naveensharma.net/)
 [![Opility](https://img.shields.io/badge/Opility-opility.com-172321?style=for-the-badge&labelColor=a7d94f)](https://opility.com/)
@@ -20,7 +20,7 @@
 
 I build practical no-code workflows, AI assistants, chatbots, AI-assisted websites, and small applications. My focus is understanding a process, connecting the right systems, mapping the data, and checking that the result actually works.
 
-I managed a computer-training franchise and its technical operations before working in healthcare SaaS implementation. I contribute requirements, workflow logic, configuration, design decisions, troubleshooting, and validation; AI tools help me write and refine code. Project statuses here are labelled honestly — live, demonstration, reference, or concept — and any impact figures are reported, not audited.
+I managed a computer-training franchise and its technical operations before working in healthcare SaaS implementation. I contribute requirements, workflow logic, configuration, design decisions, troubleshooting, and validation; AI tools help me write and refine code.
 
 ## 🎯 Current focus
 
@@ -30,18 +30,21 @@ I managed a computer-training franchise and its technical operations before work
 | Integrations & data | APIs, webhooks, JSON payloads, field mapping, connected business tools |
 | AI-assisted apps & websites | Turning requirements into interfaces and small applications, with AI support |
 | Implementation & validation | Configuring systems, testing branches and mappings, troubleshooting, documenting handoffs |
-| Opility | Building my venture across AI, Dev, QA, and Studio toward earning revenue |
+| Opility | Building my venture across AI, Dev, QA, and Studio |
 
 ## 🧩 Featured public projects
 
-| Project | What you'll find | Status |
-| --- | --- | --- |
-| [portfolio](https://github.com/naveensharmatech/portfolio) | Source of [naveensharma.net](https://naveensharma.net/) — React 18 + Vite 8 + Tailwind CSS 4, Playwright + axe CI, Ella site assistant | Live site; live AI depends on provider configuration |
-| [customer-inquiry-router-zapier](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | Gmail → Zapier → Claude → HubSpot inquiry classification and routing, with tests and docs | Reference implementation; the external Zap is inactive after trial expiry; metrics reported, not audited |
-| [iterative-array-data-transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | A proposed approach to normalizing records and transforming payloads | Concept; executable implementation not yet published |
-| [Opility](https://opility.com/) | My venture across AI, Dev, QA, and Studio | Live website; offers being packaged for launch |
+| Project | What you'll find |
+| --- | --- |
+| [portfolio](https://github.com/naveensharmatech/portfolio) | Source of [naveensharma.net](https://naveensharma.net/) — React 18 + Vite 8 + Tailwind CSS 4, Playwright + axe CI, Ella site assistant |
+| [customer-inquiry-router-zapier](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | Gmail → Zapier → Claude → HubSpot inquiry classification and routing, with tests and docs |
+| [b2b-lead-generator](https://github.com/naveensharmatech/b2b-lead-generator) | Apify Actor for discovering local and B2B businesses and publicly listed contacts |
+| [shopify-store-lead-extractor](https://github.com/naveensharmatech/shopify-store-lead-extractor) | Apify Actor for Shopify store discovery, public contacts, catalog signals, and app detection |
+| [Opility Catalog AI](https://github.com/Opility/opility-catalog-ai) | Multilingual e-commerce listing assistant — verified product facts in, listing drafts out |
+| [iterative-array-data-transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | Design for normalising records and transforming payloads |
+| [Opility](https://opility.com/) | My venture across AI, Dev, QA, and Studio |
 
-The portfolio site also documents interactive sample-data demonstrations (including an intake & mapping workbench), B2B/Shopify extraction projects, academic work, and QA learning materials — each labelled by its real status.
+The portfolio site also documents interactive sample-data demonstrations, including an intake and mapping workbench.
 
 ## 🛠️ Tech stack
 
@@ -67,7 +70,6 @@ The portfolio site also documents interactive sample-data demonstrations (includ
 | Websites and delivery | React, Vite, Tailwind CSS, GitHub, Cloudflare Pages |
 | Continuing development | Make, n8n, CRM platforms, assistants, agents, API testing |
 
-These reflect a mix of project use and ongoing learning; code-based builds are AI-assisted, and badges do not imply expert-level proficiency in every tool.
 
 ## 💼 Grounded in delivery
 
@@ -88,11 +90,11 @@ Worked with manufacturing equipment, process procedures, and quality checks.
 
 **Zapier Academy — 10 course completions grouped in three learning areas:** AI Builder · Zapier MCP · Account Admin Essentials, plus separate Zapier Qualified badges in the same three areas.
 
-Completed learning and work in progress are distinguished on my [qualifications page](https://naveensharma.net/#qualifications).
+See my [qualifications page](https://naveensharma.net/#qualifications) for certificates and learning areas.
 
 ## 🌱 Opility — Build • Automate • Grow
 
-I'm the founder of [Opility](https://opility.com/), my venture for practical AI, automation, and digital tools — live on the web, with its offers being packaged for launch.
+I'm the founder of [Opility](https://opility.com/), my venture for practical AI, automation, and digital tools.
 
 | Opility AI | Opility Dev | Opility QA | Opility Studio |
 | --- | --- | --- | --- |
@@ -106,4 +108,3 @@ Open to suitable **full-time** AI automation, integration, SaaS implementation, 
 
 **[Visit my portfolio](https://naveensharma.net/) · [Opility](https://opility.com/) · [Connect on LinkedIn](https://www.linkedin.com/in/naveensharmatech/) · [Contact me](https://naveensharma.net/#contact)**
 
-<sub>Project descriptions distinguish practical builds, references, and learning work. No client counts, income, or audited performance claims are implied; any impact figures are reported, not audited.</sub>
